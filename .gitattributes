@@ -1,0 +1,9 @@
+*.glsl text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+index.html linguist-generated=true
+*.webp binary
+*.mp4 binary
+*.jpg binary
